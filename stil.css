@@ -70,6 +70,7 @@ footer a{color:var(--mut);margin:0 6px}
   article h1{font-size:25px}
 }
 /* Hesaplayıcılar */
+.hesap [hidden]{display:none}
 .hesap{background:#f6f8fe;border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:6px 0 22px}
 .hesap label{display:block;font-weight:600;color:var(--navy);font-size:15px;margin:0 0 12px}
 .hesap label small{display:block;font-weight:400;color:var(--mut);font-size:13.5px}
