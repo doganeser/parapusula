@@ -38,7 +38,7 @@
 <form class="hesap" onsubmit="return false">
 <div class="sekme" role="group" aria-label="Hesap türü"><button type="button" id="s1" aria-pressed="true">Ne kadar birikir?</button><button type="button" id="s2" aria-pressed="false">Hedefe ayda ne kadar?</button></div>
 <label id="aylikK">Ayda ne kadar biriktireceksin?<input id="aylik" inputmode="numeric" autocomplete="off" placeholder="Örn. 5.000"></label>
-<label id="hedefK" hidden>Hedef tutar<input id="hedef" inputmode="numeric" autocomplete="off" placeholder="Örn. 250.000"></label>
+<label id="hedefK" hidden style="display:none">Hedef tutar<input id="hedef" inputmode="numeric" autocomplete="off" placeholder="Örn. 250.000"></label>
 <div class="iki">
 <label>Şu anki birikimin<small>Yoksa boş bırak</small><input id="bas" inputmode="numeric" autocomplete="off" placeholder="0"></label>
 <label>Süre (yıl)<small>Örn. 1 ya da 2,5</small><input id="yil" inputmode="decimal" autocomplete="off" placeholder="Örn. 2"></label>
@@ -77,7 +77,7 @@
   var $=function(i){return document.getElementById(i);}, mod=1, S=$("sonuc");
   ["aylik","hedef","bas"].forEach(function(i){PP.binlik($(i));});
   ["aylik","hedef","bas","yil","getiri"].forEach(function(i){$(i).addEventListener("input",hesapla);});
-  function sec(m){mod=m;$("s1").setAttribute("aria-pressed",m===1);$("s2").setAttribute("aria-pressed",m===2);$("aylikK").hidden=m!==1;$("hedefK").hidden=m!==2;hesapla();}
+  function sec(m){mod=m;$("s1").setAttribute("aria-pressed",m===1);$("s2").setAttribute("aria-pressed",m===2);$("aylikK").hidden=m!==1;$("hedefK").hidden=m!==2;$("aylikK").style.display=m===1?"":"none";$("hedefK").style.display=m===2?"":"none";hesapla();}
   $("s1").addEventListener("click",function(){sec(1);}); $("s2").addEventListener("click",function(){sec(2);});
   function yilMetni(y){var a=Math.round(y*12),yy=Math.floor(a/12),k=a%12;return (yy?yy+" yıl":"")+(yy&&k?" ":"")+(k?k+" ay":"");}
   function hesapla(){
