@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birikim hesaplama: ayda ne kadar biriktirirsem ne olur?</title>
+<meta name="description" content="Aylık birikimini ve süreyi yaz, birikiminin ne kadar olacağını gör. Ya da hedef tutarı yaz, ayda ne kadar ayırman gerektiğini hesapla. Getiri isteğe bağlı.">
+<link rel="canonical" href="https://doganeser.github.io/parapusula/hesapla/birikim-hesaplama.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Birikim hesaplama: ayda ne kadar biriktirirsem ne olur?">
+<meta property="og:description" content="Aylık birikimini ve süreyi yaz, birikiminin ne kadar olacağını gör. Ya da hedef tutarı yaz, ayda ne kadar ayırman gerektiğini hesapla. Getiri isteğe bağlı.">
+<meta property="og:url" content="https://doganeser.github.io/parapusula/hesapla/birikim-hesaplama.html">
+<meta property="og:locale" content="tr_TR">
+<meta name="theme-color" content="#2f55e4">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<meta property="og:site_name" content="ParaPusula">
+<meta property="og:image" content="https://doganeser.github.io/parapusula/img/paylasim.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ParaPusula uygulamasının bütçe ekranı">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../stil.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Birikim hesaplama", "description": "Aylık birikimini ve süreyi yaz, birikiminin ne kadar olacağını gör. Ya da hedef tutarı yaz, ayda ne kadar ayırman gerektiğini hesapla. Getiri isteğe bağlı.", "url": "https://doganeser.github.io/parapusula/hesapla/birikim-hesaplama.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Tüm tarayıcılar", "inLanguage": "tr", "isAccessibleForFree": true, "publisher": {"@type": "Organization", "name": "ParaPusula", "url": "https://doganeser.github.io/parapusula/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Ayda 5.000 ₺ biriktirirsem bir yılda ne kadar olur?", "acceptedAnswer": {"@type": "Answer", "text": "Getiri olmadan 12 ayda 60.000 ₺ olur. Birikimini getiri sağlayan bir yerde tutuyorsan, beklediğin yıllık getiriyi hesaplayıcıya yazarak yaklaşık tutarı görebilirsin."}}, {"@type": "Question", "name": "Hedef tutara ulaşmak için ayda ne kadar biriktirmeliyim?", "acceptedAnswer": {"@type": "Answer", "text": "Hedef tutardan şu anki birikimini çıkarıp kalan ay sayısına bölmek getirisiz yaklaşık cevabı verir. Hesaplayıcının “Hedefe ayda ne kadar?” sekmesi getiriyi de hesaba katar."}}, {"@type": "Question", "name": "Enflasyon hesaba katılıyor mu?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır, sonuç bugünkü değil o günkü liradır. Bugünkü parayla düşünmek istersen, getiri alanına beklediğin getiriden enflasyonu çıkardıktan sonra kalan oranı yaz."}}, {"@type": "Question", "name": "Hesaplayıcıdaki getiri garanti mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Getiri yazdığın varsayımdır; gerçek getiri değişir ve zarar da edilebilir. Bu sayfa yatırım tavsiyesi değildir."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a7bff"/><stop offset="1" stop-color="#2a33c9"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#g)"/><path d="M32 6 L37 32 L27 32 Z" fill="#f2b632"/><path d="M27 32 L37 32 L32 58 Z" fill="#fff"/><circle cx="32" cy="32" r="10" fill="#1b2a6b" stroke="#f2b632" stroke-width="2"/><text x="32" y="37.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="14" fill="#fff">₺</text></svg>ParaPusula</a>
+<nav><a href="../hesapla/">Hesapla</a><a href="../rehber/">Rehberler</a><a href="../#indir">İndir</a></nav>
+</div></header>
+<main class="wrap">
+<div class="crumb"><a href="../">ParaPusula</a> › <a href="./">Hesapla</a></div>
+<article>
+<h1>Birikim hesaplama</h1>
+<div class="meta">Son kontrol: 19 Aralık 2026</div>
+
+<form class="hesap" onsubmit="return false">
+<div class="sekme" role="group" aria-label="Hesap türü"><button type="button" id="s1" aria-pressed="true">Ne kadar birikir?</button><button type="button" id="s2" aria-pressed="false">Hedefe ayda ne kadar?</button></div>
+<label id="aylikK">Ayda ne kadar biriktireceksin?<input id="aylik" inputmode="numeric" autocomplete="off" placeholder="Örn. 5.000"></label>
+<label id="hedefK" hidden>Hedef tutar<input id="hedef" inputmode="numeric" autocomplete="off" placeholder="Örn. 250.000"></label>
+<div class="iki">
+<label>Şu anki birikimin<small>Yoksa boş bırak</small><input id="bas" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+<label>Süre (yıl)<small>Örn. 1 ya da 2,5</small><input id="yil" inputmode="decimal" autocomplete="off" placeholder="Örn. 2"></label>
+</div>
+<label>Yıllık getiri (%)<small>İsteğe bağlı. Boş bırakırsan getirisiz hesaplanır.</small><input id="getiri" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+<div class="sonuc" id="sonuc" aria-live="polite"><p class="bos">Aylık birikimini ve süreyi yaz.</p></div>
+</form>
+
+<h2>Nasıl hesaplanır?</h2>
+<p>Her ay yazdığın tutarı ay sonunda biriktirdiğini varsayarız. Getiri yazarsan, yıllık oranı aylığa çevirip birikime her ay ekleriz (bileşik getiri). Getiri yazmazsan sonuç, biriktirdiğin tutarların toplamıdır.</p>
+<p><b>Örnek:</b> Ayda 5.000 ₺, 2 yıl ve getirisiz: 24 × 5.000 = <b>120.000 ₺</b>. Aynı birikime yılda %30 getiri yazarsan sonuç yaklaşık 156.000 ₺ olur; aradaki fark varsayılan getiridir.</p>
+<p class="note">Sonuç o günün lirasıyladır, enflasyon hesaba katılmaz. Bugünkü parayla düşünmek istersen getiri alanına, beklediğin getiriden enflasyonu çıkardıktan sonra kalan oranı yaz. Getiri yalnızca senin varsayımındır, garanti değildir.</p>
+
+<h2>Birikimi kolaylaştıran 3 alışkanlık</h2>
+<ul>
+<li><b>Önce birikim:</b> maaş yatınca birikim tutarını hemen ayır, kalan parayla ayı geçir.</li>
+<li><b>Tutarı sabitle:</b> küçük ama her ay aynı tutar, büyük ama düzensiz tutardan daha kolay sürer.</li>
+<li><b>Ne biriktirdiğini yaz:</b> altın, döviz ya da fon aldıysan alış fiyatıyla not et ki bugünkü değerini görebilesin.</li>
+</ul>
+<p>Birikimini dönem dönem planlamak için <a href="../rehber/maas-gunune-gore-butce.html">maaş gününe göre bütçe</a> ve <a href="../rehber/altin-doviz-birikimi-takibi.html">altın ve döviz birikimi takibi</a> rehberlerine bakabilirsin.</p>
+<p class="note">Hesaplama yalnız senin tarayıcında yapılır. Yazdığın rakamlar hiçbir yere gönderilmez ve kaydedilmez.</p>
+<p class="note">Bu hesaplama genel bilgi içindir, yatırım tavsiyesi değildir.</p>
+<h2>Sık sorulan sorular</h2>
+<h3>Ayda 5.000 ₺ biriktirirsem bir yılda ne kadar olur?</h3><p>Getiri olmadan 12 ayda 60.000 ₺ olur. Birikimini getiri sağlayan bir yerde tutuyorsan, beklediğin yıllık getiriyi hesaplayıcıya yazarak yaklaşık tutarı görebilirsin.</p><h3>Hedef tutara ulaşmak için ayda ne kadar biriktirmeliyim?</h3><p>Hedef tutardan şu anki birikimini çıkarıp kalan ay sayısına bölmek getirisiz yaklaşık cevabı verir. Hesaplayıcının “Hedefe ayda ne kadar?” sekmesi getiriyi de hesaba katar.</p><h3>Enflasyon hesaba katılıyor mu?</h3><p>Hayır, sonuç bugünkü değil o günkü liradır. Bugünkü parayla düşünmek istersen, getiri alanına beklediğin getiriden enflasyonu çıkardıktan sonra kalan oranı yaz.</p><h3>Hesaplayıcıdaki getiri garanti mi?</h3><p>Hayır. Getiri yazdığın varsayımdır; gerçek getiri değişir ve zarar da edilebilir. Bu sayfa yatırım tavsiyesi değildir.</p>
+<div class="ilgili"><h2>İlgili sayfalar</h2><div class="list"><a href="../rehber/altin-doviz-birikimi-takibi.html"><b>Altın ve döviz birikimi nasıl takip edilir?</b></a><a href="../rehber/aile-butcesi-nasil-yapilir.html"><b>Aile bütçesi nasıl yapılır? Ev bütçesi için pratik plan</b></a><a href="asgari-odeme-hesaplama.html"><b>Asgari ödeme hesaplama</b></a></div></div>
+<div class="app"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a7bff"/><stop offset="1" stop-color="#2a33c9"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#g)"/><path d="M32 6 L37 32 L27 32 Z" fill="#f2b632"/><path d="M27 32 L37 32 L32 58 Z" fill="#fff"/><circle cx="32" cy="32" r="10" fill="#1b2a6b" stroke="#f2b632" stroke-width="2"/><text x="32" y="37.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="14" fill="#fff">₺</text></svg><p><b>ParaPusula</b> ile birikimini altın, döviz, fon ve hisse olarak telefonunda takip edebilir, bütçeni maaş gününe göre planlayabilirsin. Üyelik ve reklam yok, verilerin sende kalır. <a href="https://apps.apple.com/tr/app/id6789247732">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.preserdogan.parapusula">Google Play</a></p></div>
+</article>
+</main>
+<footer><div class="wrap">
+<a href="../">Ana sayfa</a>·<a href="../hesapla/">Hesapla</a>·<a href="../rehber/">Rehberler</a>·<a href="../gizlilik-politikasi.html">Gizlilik</a>·<a href="mailto:parapusulaapp@outlook.com.tr">İletişim</a>·<a href="https://www.instagram.com/parapusulaapp" rel="me">Instagram</a>·<a href="https://x.com/ParaPusulaApp" rel="me">X</a>
+<div style="margin-top:8px">© 2026 Doğan ESER · ParaPusula bir takip aracıdır, yatırım tavsiyesi vermez.</div>
+</div></footer>
+<script src="oranlar.js"></script>
+<script>
+(function(){
+  var $=function(i){return document.getElementById(i);}, mod=1, S=$("sonuc");
+  ["aylik","hedef","bas"].forEach(function(i){PP.binlik($(i));});
+  ["aylik","hedef","bas","yil","getiri"].forEach(function(i){$(i).addEventListener("input",hesapla);});
+  function sec(m){mod=m;$("s1").setAttribute("aria-pressed",m===1);$("s2").setAttribute("aria-pressed",m===2);$("aylikK").hidden=m!==1;$("hedefK").hidden=m!==2;hesapla();}
+  $("s1").addEventListener("click",function(){sec(1);}); $("s2").addEventListener("click",function(){sec(2);});
+  function yilMetni(y){var a=Math.round(y*12),yy=Math.floor(a/12),k=a%12;return (yy?yy+" yıl":"")+(yy&&k?" ":"")+(k?k+" ay":"");}
+  function hesapla(){
+    var bas=PP.sayi($("bas")), yil=PP.ondalik($("yil")), g=PP.ondalik($("getiri")), n=Math.round(yil*12);
+    var r=g?Math.pow(1+g/100,1/12)-1:0, k=Math.pow(1+r,n), fa=r?(k-1)/r:n;
+    if(mod===1){
+      var m=PP.sayi($("aylik"));
+      if(!m||!n){S.innerHTML='<p class="bos">Aylık birikimini ve süreyi yaz.</p>';return;}
+      var son=bas*k+m*fa, koy=bas+m*n;
+      S.innerHTML='<div class="etiket">'+yilMetni(yil)+' sonra birikimin</div><div class="buyuk">'+PP.para(son)+'</div>'+
+        '<details><summary>Ayrıntılar</summary><dl><dt>Senin koyduğun</dt><dd>'+PP.para(koy)+'</dd>'+
+        (g?'<dt>Varsayılan getiri (%'+String(g).replace(".",",")+')</dt><dd>'+PP.para(son-koy)+'</dd>':'')+
+        '<dt>Ay sayısı</dt><dd>'+n+'</dd></dl></details>';
+    } else {
+      var h=PP.sayi($("hedef"));
+      if(!h||!n){S.innerHTML='<p class="bos">Hedef tutarı ve süreyi yaz.</p>';return;}
+      var gerek=(h-bas*k)/fa;
+      if(gerek<=0){S.innerHTML='<div class="etiket">Hedefe ulaşmak için</div><div class="buyuk">Ek birikim gerekmez</div><div class="durum iyi">Şu anki birikimin bu sürede hedefe ulaşıyor</div>';return;}
+      S.innerHTML='<div class="etiket">'+PP.para(h)+' için '+yilMetni(yil)+' boyunca</div><div class="buyuk">Ayda '+PP.para(Math.ceil(gerek))+'</div>'+
+        '<details><summary>Ayrıntılar</summary><dl><dt>Senin koyacağın toplam</dt><dd>'+PP.para(bas+Math.ceil(gerek)*n)+'</dd>'+
+        (g?'<dt>Varsayılan getiri (%'+String(g).replace(".",",")+')</dt><dd>'+PP.para(h-bas-Math.ceil(gerek)*n)+'</dd>':'')+
+        '<dt>Ay sayısı</dt><dd>'+n+'</dd></dl></details>';
+    }
+  }
+})();
+</script>
+</body>
+</html>
