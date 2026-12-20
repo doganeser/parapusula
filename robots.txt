@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://parapusula.com.tr/sitemap.xml
