@@ -92,3 +92,9 @@ footer a{color:var(--mut);margin:0 6px}
 .sonuc .bos{color:var(--mut);font-size:15px}
 .uyari{background:#fff6e6;border-radius:12px;padding:10px 14px;font-size:14.5px;color:#6b4a10;margin:10px 0 0}
 @media (max-width:640px){.hesap{padding:16px 14px}.hesap .iki{grid-template-columns:1fr}.sonuc .buyuk{font-size:28px}}
+/* Rehber içi ekran görüntüsü ve ikon */
+article figure.ekran{max-width:250px;margin:6px auto 22px}
+article figure.ekran img{width:100%;height:auto;border-radius:18px;border:1px solid var(--line);display:block}
+article figure.ekran figcaption,article figure.ikon figcaption{font-size:14px;color:var(--mut);margin-top:8px;text-align:center}
+article figure.ikon{margin:4px auto 20px;text-align:center}
+article figure.ikon img{border-radius:22px}

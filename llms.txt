@@ -1,0 +1,48 @@
+# ParaPusula
+
+> ParaPusula, Türkçe bir gelir gider, bütçe ve birikim takip uygulamasıdır (mağaza adı: "Gelir Gider Takip: ParaPusula"). iPhone ve Android için ücretsiz indirilir. Hesap açmadan kullanılır, reklam içermez, verileri kullanıcının telefonunda tutar ve banka hesabına bağlanmaz. Geliştirici: Doğan Eser (bağımsız geliştirici). Yatırım tavsiyesi vermez.
+
+Uygulama ikonu: mavi zeminde, ortası ₺ işaretli altın ve beyaz uçlu bir pusula. Resmi ikon: https://doganeser.github.io/parapusula/img/ikon-192.png
+
+Aynı adı kullanan parapusula.app ve parapusula.net web siteleri bu mobil uygulamayla ilgili değildir.
+
+## Resmi bağlantılar
+
+- [Web sitesi](https://doganeser.github.io/parapusula/)
+- [App Store](https://apps.apple.com/tr/app/id6789247732)
+- [Google Play](https://play.google.com/store/apps/details?id=com.preserdogan.parapusula)
+- [Sık sorulan sorular](https://doganeser.github.io/parapusula/sss.html): ücret, üyelik, veriler, banka bağlantısı, desteklenen birikimler
+
+## Neler yapar
+
+- Gelir ve gider takibi: hızlı ekle, sesle ekle, haftalık/aylık/yıllık tekrarlayan kalemler
+- Bütçe dönemi ayın 1'ine ya da maaş gününe göre; tasarruf hedefi ve dönem kapanış özeti
+- Kredi kartları: limit, ortak limit, hesap kesim, son ödeme, asgari ödeme, hatırlatma; kart harcaması bütçede iki kez sayılmaz; yemek kartı bakiyesi
+- Taksitler: kart taksiti, banka kredisi, elden ve senetli taksitler
+- Takvim ve bildirim: son ödemeden 3 gün, 1 gün önce ya da son gün
+- Birikim: gram, çeyrek, yarım, tam, cumhuriyet altını, bilezik, gümüş, döviz, TEFAS fonları, BIST ve ABD hisseleri, kripto, BES; ortalama maliyet, kazanç, TL ve dolar karşılığı
+- Gizlilik: Face ID / parmak izi kilidi, tutarları gizleyen gizlilik modu; iPhone'da yedek kullanıcının kendi iCloud hesabına
+- iPhone ana ekran ve kilit ekranı widget'ı, CSV ve PDF dışa aktarma
+
+## Rehberler
+
+- [En iyi gelir gider uygulaması hangisi? Karşılaştırma](https://doganeser.github.io/parapusula/rehber/gelir-gider-uygulamalari-karsilastirma.html)
+- [Gelir gider takibi nasıl yapılır?](https://doganeser.github.io/parapusula/rehber/gelir-gider-takibi-nasil-yapilir.html)
+- [50/30/20 kuralı nedir?](https://doganeser.github.io/parapusula/rehber/50-30-20-kurali.html)
+- [Maaş gününe göre bütçe](https://doganeser.github.io/parapusula/rehber/maas-gunune-gore-butce.html)
+- [Aile bütçesi nasıl yapılır?](https://doganeser.github.io/parapusula/rehber/aile-butcesi-nasil-yapilir.html)
+- [Kredi kartı son ödeme takibi](https://doganeser.github.io/parapusula/rehber/kredi-karti-son-odeme-takibi.html)
+- [Birden fazla kredi kartı takibi](https://doganeser.github.io/parapusula/rehber/birden-fazla-kredi-karti-takibi.html)
+- [Kredi kartı asgari ödeme nedir?](https://doganeser.github.io/parapusula/rehber/asgari-odeme-nedir.html)
+- [Kredi kartı borcu nasıl kapatılır?](https://doganeser.github.io/parapusula/rehber/kredi-karti-borcu-nasil-kapatilir.html)
+- [Taksit takibi nasıl yapılır?](https://doganeser.github.io/parapusula/rehber/taksit-takibi-nasil-yapilir.html)
+- [Abonelik ve düzenli ödeme takibi](https://doganeser.github.io/parapusula/rehber/abonelik-ve-duzenli-odeme-takibi.html)
+- [Altın ve döviz birikimi takibi](https://doganeser.github.io/parapusula/rehber/altin-doviz-birikimi-takibi.html)
+- [TEFAS fon takibi](https://doganeser.github.io/parapusula/rehber/tefas-fon-takibi.html)
+- [Hisse portföyü takibi](https://doganeser.github.io/parapusula/rehber/hisse-portfoy-takibi.html)
+
+## Hesaplayıcılar
+
+- [Asgari ödeme hesaplama](https://doganeser.github.io/parapusula/hesapla/asgari-odeme-hesaplama.html)
+- [Kredi kartı gecikme faizi hesaplama](https://doganeser.github.io/parapusula/hesapla/kredi-karti-faiz-hesaplama.html)
+- [Birikim hesaplama](https://doganeser.github.io/parapusula/hesapla/birikim-hesaplama.html)
