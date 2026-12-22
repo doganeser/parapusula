@@ -18,12 +18,14 @@
 </head>
 <body>
   <h1>ParaPusula — Gizlilik Politikası</h1>
-  <p class="date">Son güncelleme: 11 Aralık 2026 · Geliştirici: Doğan ESER</p>
+  <p class="date">Son güncelleme: 22 Aralık 2026 · Geliştirici: Doğan ESER</p>
 
   <p>
-    <strong>Kısaca:</strong> ParaPusula (iPhone ve Android) sizden hiçbir kişisel veri toplamaz ve
-    verilerinizi bize ya da başka bir şirkete ait hiçbir sunucuya göndermez. Verileriniz telefonunuzda durur;
-    otomatik yedek, iPhone'da yalnızca sizin kendi iCloud alanınıza yazılır. Reklam içermez.
+    <strong>Kısaca:</strong> ParaPusula (iPhone ve Android) sizden hiçbir kişisel veri toplamaz.
+    Girdiğiniz gelir, gider, kart, taksit ve birikim bilgileri telefonunuzda durur; bize ya da başka bir şirkete
+    gönderilmez. Otomatik yedek, iPhone'da yalnızca sizin kendi iCloud alanınıza yazılır. Uygulama yalnızca güncel
+    fiyatları almak, güncelleme olup olmadığını sormak ve sizin isteğinizle anonim bir ankete cevap göndermek için
+    internete bağlanır. Reklam içermez.
   </p>
 
   <h2>Toplanan Veriler</h2>
@@ -51,7 +53,7 @@
     <strong>sizin kendi iCloud hesabınızdaki</strong> uygulama alanına yazılır (son yedek ve bir önceki günün yedeği);
     böylece telefon değiştirdiğinizde ya da uygulamayı yeniden kurduğunuzda verilerinizi geri yükleyebilirsiniz.
     Bu dosyalar yalnızca sizin Apple hesabınızla erişilebilir; Apple'ın gizlilik politikasına tabidir ve
-    tarafımızca görülemez. Bizim sunucumuz yoktur. Otomatik yedeği dilediğiniz zaman uygulamada
+    geliştirici bu yedeklere erişemez. Otomatik yedeği dilediğiniz zaman uygulamada
     Ayarlar › Yedekleme bölümünden kapatabilirsiniz. iCloud'daki yedeği iPhone'unuzda
     Ayarlar › [adınız] › iCloud › Saklama Alanını Yönet bölümünden silebilirsiniz.
     Android'de otomatik yedek yalnızca cihazda saklanır.
@@ -77,11 +79,27 @@
 
   <h2>İnternet Bağlantısı</h2>
   <p>
-    Uygulama, yalnızca güncel piyasa fiyatlarını (yatırım fonu, hisse senedi, altın,
-    gümüş, döviz, kripto para ve döviz kurları) gösterebilmek için internet üzerinden
-    veri <strong>alır</strong>. Bu istekler yapılırken hiçbir kişisel veriniz
-    gönderilmez; yalnızca hangi sembolün fiyatının istendiği bilgisi iletilir.
-    Fiyat verileri kamuya açık finansal veri kaynaklarından sağlanır.
+    Uygulama internete yalnızca aşağıdaki durumlarda bağlanır. Hiçbirinde portföyünüz, tutarlarınız,
+    gelir-gider kayıtlarınız ya da kimliğinizi gösteren bir bilgi gönderilmez.
+  </p>
+  <ul>
+    <li><strong>Güncel fiyatlar:</strong> Altın, gümüş, döviz, hisse, kripto ve fon fiyatları geliştiricinin
+    Cloudflare üzerinde çalışan fiyat sunucusundan (fiyat.doganeser.com; ulaşılamazsa aynı sunucunun yedek adresi)
+    alınır. Sunucu fiyatları kamuya açık finansal veri kaynaklarından toplar. İstekte yalnızca hangi sembolün
+    fiyatının istendiği bilgisi gider; adet, tutar ya da portföy bilgisi gitmez. Sunucu bu istekleri bir kişiyle
+    ilişkilendirmez ve saklamaz.</li>
+    <li><strong>Fon fiyatları:</strong> Bazı fon bilgileri doğrudan TEFAS'tan (tefas.gov.tr) alınır. TEFAS'a doğrudan
+    ulaşılamazsa istek, corsproxy.io adlı aracı bir hizmet üzerinden iletilir; bu durumda fon kodu bu hizmete de ulaşır.</li>
+    <li><strong>Uygulama güncellemeleri:</strong> Uygulama açıldığında, yeni bir güncelleme olup olmadığını uygulamanın
+    altyapı sağlayıcısı Expo'nun güncelleme sunucusuna sorar. Bu istekte uygulama sürümü, işletim sistemi ve bu kuruluma
+    özgü rastgele bir kimlik gider; uygulamaya girdiğiniz bilgiler gitmez.</li>
+    <li><strong>İsteğe bağlı Pro fiyat anketi:</strong> Ayarlar › Pro sayfasındaki ankete cevap verirseniz, yazdığınız
+    aylık tutar (ya da "Almam" cevabı) ve uygulama sürümü fiyat sunucusuna bir kez gönderilir. Adınız, cihaz kimliğiniz
+    ya da başka bir bilginiz gönderilmez; sunucu yalnızca toplam cevap sayılarını tutar.</li>
+  </ul>
+  <p>
+    Sunucular ve bu hizmetler, bağlantının kurulabilmesi için IP adresiniz gibi teknik bilgileri kendi
+    politikaları kapsamında işleyebilir.
   </p>
 
   <h2>Uygulama Kilidi (Face ID / Touch ID / Parmak İzi)</h2>
@@ -117,10 +135,13 @@
     Cihazınızda uygulama geliştiricileriyle analiz verisi paylaşmayı kabul ettiyseniz Apple, indirme ve oturum sayısı gibi anonim ve toplu kullanım istatistiklerini geliştiriciyle paylaşabilir. Android'de Google Play de, cihaz ayarlarınıza bağlı olarak yükleme sayısı ve uygulama çökmeleri gibi anonim ve toplu istatistikleri geliştiriciyle paylaşabilir. Bu istatistikler kimliğinizi içermez ve Apple'ın veya Google'ın gizlilik politikasına tabidir. ParaPusula'nın kendisi analiz verisi toplamaz.
   </p>
 
-  <h2>Üçüncü Taraflarla Paylaşım</h2>
+  <h2>Üçüncü Taraflar</h2>
   <p>
-    Toplanan kişisel veri olmadığı için, üçüncü taraflarla paylaşılan hiçbir kişisel
-    veri de yoktur. Uygulama reklam içermez ve reklam takip teknolojileri kullanmaz.
+    Toplanan kişisel veri olmadığı için, üçüncü taraflarla paylaşılan kişisel veri de yoktur.
+    Uygulamanın çalışması için bağlandığı hizmetler şunlardır: fiyat sunucusunun altyapısı Cloudflare,
+    uygulama güncellemeleri için Expo, fon fiyatları için TEFAS ve gerektiğinde aracı hizmet corsproxy.io.
+    Bu hizmetlere yalnızca yukarıda anlatılan bilgiler ulaşır. Uygulama reklam içermez ve reklam takip
+    teknolojileri kullanmaz.
   </p>
 
   <h2>Yatırım Tavsiyesi Değildir</h2>
@@ -143,12 +164,14 @@
   <hr />
 
   <h1>ParaPusula — Privacy Policy</h1>
-  <p class="date">Last updated: December 11, 2026 · Developer: Doğan ESER</p>
+  <p class="date">Last updated: December 22, 2026 · Developer: Doğan ESER</p>
 
   <p>
-    <strong>In short:</strong> ParaPusula (iPhone and Android) does not collect any personal data and never
-    sends your data to any server of ours or of any other company. Your data stays on your phone;
-    on iPhone, automatic backup is written only to your own iCloud storage. It contains no ads.
+    <strong>In short:</strong> ParaPusula (iPhone and Android) does not collect any personal data.
+    The income, expense, card, instalment and savings information you enter stays on your phone and is never
+    sent to us or to any other company. On iPhone, automatic backup is written only to your own iCloud storage.
+    The app connects to the internet only to fetch current prices, to check for updates and, if you choose,
+    to send an anonymous survey answer. It contains no ads.
   </p>
 
   <h2>Data Collection</h2>
@@ -175,7 +198,7 @@
     the app's folder in <strong>your own iCloud account</strong> (the latest backup and the previous day's),
     so that you can restore your data when you change phones or reinstall the app.
     These files are accessible only with your Apple account, are governed by Apple's privacy policy, and
-    cannot be seen by us. We operate no server. You can turn automatic backup off at any time in the app under
+    cannot be accessed by the developer. You can turn automatic backup off at any time in the app under
     Settings › Backup (Ayarlar › Yedekleme). You can delete the iCloud backup on your iPhone under
     Settings › [your name] › iCloud › Manage Storage. On Android, automatic backups are kept on the device only.
   </p>
@@ -199,10 +222,28 @@
 
   <h2>Internet Connection</h2>
   <p>
-    The app connects to the internet solely to <strong>retrieve</strong> current market
-    prices (investment funds, stocks, gold, silver, foreign currencies, cryptocurrencies,
-    and exchange rates). No personal data is sent with these requests — only which symbol's
-    price is being requested. Price data comes from publicly available financial sources.
+    The app connects to the internet only in the cases below. None of them sends your portfolio,
+    amounts, income and expense records or anything that identifies you.
+  </p>
+  <ul>
+    <li><strong>Current prices:</strong> Gold, silver, currency, stock, crypto and fund prices come from the
+    developer's price server running on Cloudflare (fiyat.doganeser.com; if it cannot be reached, a backup address
+    of the same server). The server gathers prices from publicly available financial sources. A request contains
+    only which symbol's price is wanted; no quantities, amounts or portfolio details are sent. The server does not
+    link these requests to a person and does not store them.</li>
+    <li><strong>Fund prices:</strong> Some fund information is fetched directly from TEFAS (tefas.gov.tr). If TEFAS
+    cannot be reached directly, the request is passed through an intermediary service called corsproxy.io; in that
+    case the fund code also reaches that service.</li>
+    <li><strong>App updates:</strong> When the app opens, it asks the update server of Expo, the app's platform
+    provider, whether a new update is available. This request contains the app version, the operating system and a
+    random identifier specific to this installation; nothing you entered in the app is sent.</li>
+    <li><strong>Optional Pro price survey:</strong> If you answer the survey on the Settings › Pro page, the monthly
+    amount you type (or the "I wouldn't buy" answer) and the app version are sent once to the price server. Your name,
+    device identifier or any other information is not sent; the server keeps only total answer counts.</li>
+  </ul>
+  <p>
+    These servers and services may process technical information such as your IP address under their own
+    policies so that the connection can be made.
   </p>
 
   <h2>App Lock (Face ID / Touch ID / Fingerprint)</h2>
@@ -238,10 +279,12 @@
     If you have chosen to share analytics with app developers on your device, Apple may share anonymous, aggregated usage statistics (such as download and session counts) with the developer. On Android, depending on your device settings, Google Play may also share anonymous, aggregated statistics (such as install counts and app crashes) with the developer. These statistics do not identify you and are subject to Apple's or Google's privacy policy. ParaPusula itself does not collect analytics data.
   </p>
 
-  <h2>Sharing With Third Parties</h2>
+  <h2>Third Parties</h2>
   <p>
-    Since no personal data is collected, no personal data is shared with third parties.
-    The app contains no advertising and uses no ad-tracking technologies.
+    Since no personal data is collected, no personal data is shared with third parties. The services the app
+    connects to in order to work are: Cloudflare, which hosts the price server; Expo, for app updates; TEFAS, for
+    fund prices; and, when needed, the intermediary service corsproxy.io. Only the information described above
+    reaches these services. The app contains no advertising and uses no ad-tracking technologies.
   </p>
 
   <h2>Not Investment Advice</h2>
