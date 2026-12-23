@@ -98,3 +98,25 @@ article figure.ekran img{width:100%;height:auto;border-radius:18px;border:1px so
 article figure.ekran figcaption,article figure.ikon figcaption{font-size:14px;color:var(--mut);margin-top:8px;text-align:center}
 article figure.ikon{margin:4px auto 20px;text-align:center}
 article figure.ikon img{border-radius:22px}
+
+/* ekran görüntüsü şeridi (doganeser.com ile aynı) */
+.ekr-alt{color:var(--mut);font-size:15px;margin:-6px 0 14px}
+.shots{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch}
+.shots figure{margin:0;flex:0 0 250px;scroll-snap-align:start}
+.shots img{width:100%;height:auto;display:block;border-radius:20px;border:1px solid var(--line);background:#fff}
+.shots figcaption{font-size:14px;color:var(--mut);margin-top:8px;text-align:center}
+@media (max-width:640px){.shots figure{flex-basis:62%}}
+.gal{position:relative}
+.gal-ok{display:none;position:absolute;top:calc(50% - 30px);transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--blue);font-size:28px;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(22,24,43,.14);z-index:2;padding:0 0 3px}
+.gal-ok.geri{left:-10px}.gal-ok.ileri{right:-10px}
+.gal.tasar .gal-ok{display:grid;place-items:center}
+.gal-ok:disabled{opacity:.35;cursor:default}
+.gal-ok:hover:not(:disabled){background:var(--soft)}
+.gal-noktalar{display:flex;justify-content:center;gap:4px;margin-top:2px}
+.gal-noktalar[hidden]{display:none}
+.gal-noktalar button{width:28px;height:28px;border:0;background:none;padding:0;cursor:pointer;display:grid;place-items:center}
+.gal-noktalar button:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--line);transition:background .2s,transform .2s}
+.gal-noktalar button[aria-current]:before{background:var(--blue);transform:scale(1.25)}
+.gal-ok:focus-visible,.gal-noktalar button:focus-visible,.shots:focus-visible{outline:3px solid var(--blue2);outline-offset:3px;border-radius:12px}
+@media (hover:none) and (pointer:coarse){.gal.tasar .gal-ok{display:none}}
+@media (prefers-reduced-motion:reduce){.gal-noktalar button:before{transition:none}}
