@@ -40,6 +40,7 @@ Aynı adı kullanan parapusula.app ve parapusula.net web siteleri bu mobil uygul
 - [Taksit takibi nasıl yapılır?](https://parapusula.com.tr/rehber/taksit-takibi-nasil-yapilir.html)
 - [Abonelik ve düzenli ödeme takibi](https://parapusula.com.tr/rehber/abonelik-ve-duzenli-odeme-takibi.html)
 - [Altın ve döviz birikimi takibi](https://parapusula.com.tr/rehber/altin-doviz-birikimi-takibi.html)
+- [Enflasyona karşı birikim ve reel getiri](https://parapusula.com.tr/rehber/enflasyona-karsi-birikim.html)
 - [TEFAS fon takibi](https://parapusula.com.tr/rehber/tefas-fon-takibi.html)
 - [Hisse portföyü takibi](https://parapusula.com.tr/rehber/hisse-portfoy-takibi.html)
 
