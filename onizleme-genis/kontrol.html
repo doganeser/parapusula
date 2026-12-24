@@ -1,9 +1,0 @@
-<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>kontrol</title><style>body{margin:0;font:13px sans-serif}iframe{border:1px solid #999;margin:4px;vertical-align:top}pre{margin:6px;white-space:pre-wrap}</style></head><body><pre id="r" aria-label="sonuc">bekliyor</pre><div id="f"></div><script>
-var q=new URLSearchParams(location.search),W=q.get("w").split(","),S=q.get("s").split(","),H=+(q.get("h")||700),gor=q.get("g")==="1",out=[],n=W.length*S.length;
-function bitti(){if(--n===0)document.getElementById("r").textContent=out.join(" | ");}
-W.forEach(function(w){S.forEach(function(s){var i=document.createElement("iframe");i.style.width=w+"px";i.style.height=H+"px";i.setAttribute("aria-hidden","true");
-i.onload=function(){setTimeout(function(){var d=i.contentDocument,e=d.documentElement,c=e.clientWidth,k=[];d.querySelectorAll("body *").forEach(function(x){if(x.closest(".shots")||x.closest("svg"))return;var b=x.getBoundingClientRect();if(b.width&&(b.right>c+1||b.left<-1))k.push(x.tagName+"."+x.className)});
-d.querySelectorAll("p,h1,h2,h3,td,a,b").forEach(function(x){if(x.scrollWidth>x.clientWidth+2&&getComputedStyle(x).display!=="inline")k.push("TASMA "+x.tagName)});
-out.push(w+" "+(s||"/")+" kayma="+(e.scrollWidth-c)+(k.length?" !"+k.slice(0,4).join(","):" ok")+" [n="+d.querySelectorAll("body *").length+"]");if(!gor)i.remove();bitti();},900)};
-i.src=s;document.getElementById("f").appendChild(i)})});
-</script></body></html>
