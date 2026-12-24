@@ -68,6 +68,7 @@ footer a{color:var(--mut);margin:0 6px}
   .top nav a{margin-left:12px;font-size:14px}
   article{padding:22px 18px 26px;border-radius:14px}
   article h1{font-size:25px}
+  article table{display:block;overflow-x:auto}
 }
 /* Hesaplayıcılar */
 .hesap [hidden]{display:none}
