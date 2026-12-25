@@ -89,7 +89,7 @@
     ulaşılamazsa istek, corsproxy.io adlı aracı bir hizmet üzerinden iletilir; bu durumda fon kodu bu hizmete de ulaşır.</li>
     <li><strong>Fon ve hisse arama:</strong> Bir fon ya da hisse ararken yazdığınız metin, sonuçları bulmak için fiyat
     sunucusuna ve oradan finansal veri sağlayıcılarına iletilir. Bu istekte kimliğinizi gösteren bir bilgi ya da
-    portföyünüz gitmez.</li>
+    portföyünüz gitmez. Aynı arama hızlı açılsın diye sonuç, kimliğinizle ilişkilendirilmeden sunucuda en çok 1 saat tutulur.</li>
     <li><strong>Uygulama güncellemeleri:</strong> Uygulama açıldığında, yeni bir güncelleme olup olmadığını uygulamanın
     altyapı sağlayıcısı Expo'nun güncelleme sunucusuna sorar. Bu istekte uygulama sürümü, işletim sistemi, yüklü güncellemenin numarası ve bu kuruluma özgü rastgele bir kimlik gider. Uygulama açılırken bir hata olursa sonraki istekte teknik hata metni ve açılamayan güncellemenin numarası da gidebilir. Uygulama bu isteğe girdiğiniz bilgileri eklemez.</li>
     <li><strong>Hisse logoları:</strong> Hisse simgelerinin görselleri aynı fiyat sunucusundan alınır; istekte yalnızca
@@ -246,7 +246,7 @@
     case the fund code also reaches that service.</li>
     <li><strong>Fund and stock search:</strong> The text you type when searching for a fund or stock is sent to the price
     server, and from there to financial data providers, to find matches. This request contains nothing that identifies
-    you and no portfolio details.</li>
+    you and no portfolio details. So that the same search opens quickly, the result is kept on the server for at most 1 hour, without being linked to your identity.</li>
     <li><strong>App updates:</strong> When the app opens, it asks the update server of Expo, the app's platform
     provider, whether a new update is available. This request contains the app version, the operating system, the number of the installed update and a random identifier specific to this installation. If an error occurs while the app is opening, the next request may also contain the technical error text and the number of the update that failed to open. The app does not add the information you entered to this request.</li>
     <li><strong>Stock logos:</strong> Images for stock icons come from the same price server; a request contains only the
