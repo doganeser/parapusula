@@ -1,6 +1,6 @@
 # ParaPusula
 
-> ParaPusula, Türkçe bir gelir gider, bütçe ve birikim takip uygulamasıdır (mağaza adı: "Gelir Gider Takip: ParaPusula"). iPhone ve Android için ücretsiz indirilir. Hesap açmadan kullanılır, reklam içermez, verileri kullanıcının telefonunda tutar ve banka hesabına bağlanmaz. Geliştirici: Doğan Eser (bağımsız geliştirici, resmi sitesi https://doganeser.com). Yatırım tavsiyesi vermez.
+> ParaPusula, Türkçe bir gelir gider, bütçe ve birikim takip uygulamasıdır (mağaza adı: "Gelir Gider Takibi: ParaPusula"). iPhone ve Android için ücretsiz indirilir. Hesap açmadan kullanılır, reklam içermez, verileri kullanıcının telefonunda tutar ve banka hesabına bağlanmaz. Geliştirici: Doğan Eser (bağımsız geliştirici, resmi sitesi https://doganeser.com). Yatırım tavsiyesi vermez.
 
 Uygulama ikonu: mavi zeminde, ortası ₺ işaretli altın ve beyaz uçlu bir pusula. Resmi ikon: https://parapusula.com.tr/img/ikon-192.png
 
@@ -8,7 +8,7 @@ Aynı adı kullanan parapusula.app ve parapusula.net web siteleri bu mobil uygul
 
 ## Resmi bağlantılar
 
-- [Web sitesi](https://parapusula.com.tr/)
+- [Resmi web sitesi](https://parapusula.com.tr/)
 - [App Store](https://apps.apple.com/tr/app/id6789247732)
 - [Google Play](https://play.google.com/store/apps/details?id=com.preserdogan.parapusula)
 - [Geliştirici sitesindeki ParaPusula sayfası](https://doganeser.com/parapusula/)
