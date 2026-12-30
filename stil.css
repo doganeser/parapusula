@@ -151,3 +151,22 @@ article figure.ikon img{border-radius:22px}
 }
 @media (min-width:1100px){.shots figure{flex-basis:calc((100% - 72px)/5)}}
 @media (min-width:1600px){.wrap{max-width:1400px}}
+
+/* Ana sayfa üst bölümü: telefonda gerçek uygulama ekranı */
+.hero:has(.tel){padding-bottom:0;overflow:hidden}
+.hero-ic{display:grid;gap:34px;justify-items:start}
+.tel{justify-self:center;width:270px;height:319px;overflow:hidden;border:7px solid #0b0f1e;border-bottom:0;border-radius:44px 44px 0 0;background:#f3f5fa;box-shadow:0 0 0 1px rgba(255,255,255,.22),0 24px 50px rgba(10,16,60,.35)}
+.tel img{display:block;width:100%;height:auto}
+@media (min-width:700px){
+  .hero-ic{grid-template-columns:minmax(0,1fr) 250px;gap:32px;align-items:center}
+  .hero-ic>div:first-child{padding-bottom:44px}
+  .tel{width:250px;height:394px;align-self:end}
+}
+@media (min-width:900px){
+  .hero:has(.tel){padding-top:48px}
+  .hero-ic{grid-template-columns:minmax(0,1fr) 300px;gap:64px}
+  .hero-ic>div:first-child{padding-bottom:48px}
+  .hero-ic p{max-width:660px}
+  .tel{width:300px;height:474px;justify-self:end;border-width:8px;border-radius:50px 50px 0 0}
+}
+@media (min-width:1200px){.tel{margin-right:56px}}
