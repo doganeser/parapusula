@@ -6,7 +6,8 @@
 var PP_ORANLAR = {
   // Aylık azami oranlar (TL alışveriş). En yenisi en sonda.
   aylar: [
-    { ay: "2026-12", ad: "Aralık 2026", akdi: [3.08, 3.58, 4.08], gecikme: [3.38, 3.88, 4.38] }
+    { ay: "2026-12", ad: "Aralık 2026", akdi: [3.08, 3.58, 4.08], gecikme: [3.38, 3.88, 4.38] },
+    { ay: "2027-01", ad: "Ocak 2027", akdi: [3.08, 3.58, 4.08], gecikme: [3.38, 3.88, 4.38] }
   ],
   // Dönem borcu dilimleri (alt ve üst eşik), yürürlük tarihine göre.
   esikler: [
@@ -16,7 +17,7 @@ var PP_ORANLAR = {
   // BDDK asgari ödeme oranları (kart limitine göre).
   asgari: [ { limitEnFazla: 100000, oran: 20 }, { limitEnFazla: 200000, oran: 30 }, { limitEnFazla: Infinity, oran: 40 } ],
   vergi: { kkdf: 15, bsmv: 15 },
-  kontrolTarihi: "19 Aralık 2026"
+  kontrolTarihi: "2 Ocak 2027"
 };
 
 var PP = (function () {
